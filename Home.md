@@ -1,1 +1,1 @@
-Welcome to the academia-hugo wiki!
+[Popular sites powered by Academia Hugo](https://github.com/themefisher/academia-hugo/wiki/Popular-sites-powered-by-Academia-Hugo)
